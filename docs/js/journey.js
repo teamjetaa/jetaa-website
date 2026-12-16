@@ -16,7 +16,7 @@ async function start() {
   const ox = small ? 0 : 0.3, oy = small ? 0.4 : 0, dz = small ? 2.1 : 0;
   let head, brain;
   try {
-    head = new Field(sec.querySelector('#j-head'), await headShape('assets/head.json', small ? 40000 : 90000), {
+    head = new Field(sec.querySelector('#j-head'), await headShape('/assets/head.json', small ? 40000 : 90000), {
       quant: 3, size: 0.0032, spin: 0.04, follow: 0.12, dust: -0.75, assemble: false,
       view: { yaw: 0.95, pitch: 0.02, dist: 3.1 + dz, x: ox, y: oy - 0.02, zoom: 1 },
     });

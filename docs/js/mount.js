@@ -5,9 +5,9 @@ import { headShape, photoShape, globeShape, torusShape, waveShape, Field } from 
 const J = (window.JETAA = window.JETAA || { fields: {} });
 const cache = {};
 const shapeFor = name => cache[name] || (cache[name] = (
-  name === 'head' ? headShape('assets/head.json') :
-  name === 'head-dense' ? headShape('assets/head.json', innerWidth < 960 ? 60000 : 150000) :
-  name === 'founder' ? photoShape('assets/founder.webp') :
+  name === 'head' ? headShape('/assets/head.json') :
+  name === 'head-dense' ? headShape('/assets/head.json', innerWidth < 960 ? 60000 : 150000) :
+  name === 'founder' ? photoShape('/assets/founder.webp') :
   name === 'globe' ? Promise.resolve(globeShape()) :
   name === 'torus' ? Promise.resolve(torusShape()) :
   Promise.resolve(waveShape())
